@@ -1,6 +1,9 @@
-crewai==1.14.5
-crewai-tools==1.14.5
-agentops==0.4.4
-yfinance>=0.2.54
-streamlit
-ipykernel
+crewai[tools]>=1.12.2
+gradio>=4.0.0
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+feature-engine>=1.6.0
+joblib>=1.3.0
+python-dotenv>=1.0.0
